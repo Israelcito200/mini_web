@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mi Tienda - Contacto</title>
+</head>
+<body>
+  <header>
+    <h1>Contacto</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="productos.html">Productos</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="registro.html">Registro</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Información de contacto</h2>
+      <p>Teléfono: +1 555 123 4567</p>
+      <p>Dirección: Calle Ejemplo 123, Ciudad</p>
+      <p>Email: <a href="mailto:info@mitienda.example">info@mitienda.example</a></p>
+    </section>
+
+    
+
+    <section>
+      <h2>Agregar contacto</h2>
+      <p>Envíanos un mensaje por correo electrónico (HTML puro, usa tu cliente de correo):</p>
+      <form action="mailto:info@mitienda.example" method="post" enctype="text/plain">
+        <p>
+          <label for="contNombre">Nombre:</label><br>
+          <input type="text" id="contNombre" name="Nombre" required>
+        </p>
+        <p>
+          <label for="contEmail">Correo electrónico:</label><br>
+          <input type="email" id="contEmail" name="Email" required>
+        </p>
+        <p>
+          <label for="contMensaje">Mensaje:</label><br>
+          <textarea id="contMensaje" name="Mensaje" rows="4"></textarea>
+        </p>
+        <p>
+          <button type="submit">Enviar correo</button>
+        </p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Mi Tienda</p>
+  </footer>
+</body>
+</html>

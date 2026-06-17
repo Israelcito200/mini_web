@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mi Tienda - Productos</title>
+</head>
+<body>
+  <header>
+    <h1>Productos</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="productos.html">Productos</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="registro.html">Registro</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Categorías</h2>
+      <ul>
+        <li>Electrónica</li>
+        <li>Hogar</li>
+        <li>Ropa</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Listado de productos</h2>
+      <table border="1">
+        <thead>
+          <tr>
+            <th>Imagen</th>
+            <th>Nombre</th>
+            <th>Descripción</th>
+            <th>Precio</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><img src="img/productos/prod1.jpg" alt="Producto 1" width="120"></td>
+            <td>Cocina</td>
+            <td>6 ESTUFAS A CORRIENTE Y GAS</td>
+            <td>$19.99</td>
+          </tr>
+          <tr>
+            <td><img src="img/productos/prod2.jpg" alt="Producto 2" width="120"></td>
+            <td>Nevera</td>
+            <td>DOBLE PUERTA CONGELADOR INTELIGENTE</td>
+            <td>$29.99</td>
+          </tr>
+          <tr>
+            <td><img src="img/productos/prod3.jfif" alt="Producto 3" width="120"></td>
+            <td>Tv</td>
+            <td>RCA NOVA 50 PULGADAS</td>
+            <td>$39.99</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3>Agregar producto</h3>
+      <p>Envía los datos por correo al administrador. Esto usa solo HTML y el cliente de correo del usuario.</p>
+      <form action="mailto:info@mitienda.example" method="post" enctype="text/plain">
+        <p>
+          <label for="prodNombre">Nombre:</label><br>
+          <input type="text" id="prodNombre" name="Nombre" required>
+        </p>
+        <p>
+          <label for="prodDesc">Descripción:</label><br>
+          <input type="text" id="prodDesc" name="Descripción">
+        </p>
+        <p>
+          <label for="prodPrecio">Precio:</label><br>
+          <input type="text" id="prodPrecio" name="Precio">
+        </p>
+        <p>
+          <label for="prodImagen">Ruta imagen (opcional):</label><br>
+          <input type="text" id="prodImagen" name="Imagen">
+        </p>
+        <p>
+          <button type="submit">Enviar por correo</button>
+        </p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Mi Tienda</p>
+  </footer>
+</body>
+</html>
